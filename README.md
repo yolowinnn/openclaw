@@ -1,2 +1,3 @@
-# openclaw
-Giving OpenClaw a massive overhaul with some cool new features!
+# OpenClaw experiments
+
+This repository is reserved for experiments with OpenClaw. It currently contains project documentation and a [license](LICENSE).
